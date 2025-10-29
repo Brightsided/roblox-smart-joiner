@@ -1,0 +1,16 @@
+# Roblox Auto Joiner Pro - Dependencias
+
+# Discord (versión self-bot)
+discord.py-self
+
+# Interfaz gráfica moderna
+customtkinter
+
+# Notificaciones del sistema
+plyer
+
+# Procesamiento de imágenes
+pillow
+
+# Gestión de procesos
+psutil
